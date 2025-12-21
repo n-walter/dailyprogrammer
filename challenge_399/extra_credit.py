@@ -1,6 +1,5 @@
 def lettersum(letter: str):
-    vals = {chr(i + 96): i for i in range(1, 27)}
-    return sum([vals[c] for c in list(letter)])
+    return sum([ord(c) - 96 for c in letter])
 
 
 def challenge_1():
