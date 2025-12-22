@@ -22,3 +22,10 @@ def coin_count(value: int) -> int:
                 count += 1
                 break
     return count
+
+def coin_count_remainders(value: int) -> int:
+    count = 0
+    for c in coin_values:
+        count += value // c
+        value = value % c
+    return count
